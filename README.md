@@ -1,4 +1,6 @@
-# Oops, Wrong Repo, No More
+# set-vscode-color
+
+![Demo](assets/demo.gif)
 
 给每个 VS Code 项目一个“工牌色”，减少开错窗口改错代码的事故。
 
@@ -39,13 +41,6 @@ node set-vscode-color.js
 
 - macOS: `Cmd + Shift + P` -> `Developer: Reload Window`
 - Windows/Linux: `Ctrl + Shift + P` -> `Developer: Reload Window`
-
-### 作为本地命令使用（可选）
-
-```bash
-npm link
-set-vscode-color
-```
 
 ### 输出示例
 
@@ -112,13 +107,6 @@ node set-vscode-color.js
 
 - macOS: `Cmd + Shift + P` -> `Developer: Reload Window`
 - Windows/Linux: `Ctrl + Shift + P` -> `Developer: Reload Window`
-
-### Optional: use as a local CLI command
-
-```bash
-npm link
-set-vscode-color
-```
 
 ### Example output
 
